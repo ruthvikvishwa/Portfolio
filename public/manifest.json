@@ -1,15 +1,1 @@
-{
-  "short_name": "Ruthvik",
-  "name": "Ruthvik Vishwanathwar — Data Engineer",
-  "icons": [
-    {
-      "src": "favicon.png",
-      "sizes": "any",
-      "type": "image/png"
-    }
-  ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#3D2B1F",
-  "background_color": "#FAF6F1"
-}
+{}
